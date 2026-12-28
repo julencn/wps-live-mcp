@@ -1,0 +1,12 @@
+.token
+server.log
+backups/
+dist/
+test/
+.DS_Store
+*.log
+.env
+.env.*
+__pycache__/
+*.pyc
+node_modules/

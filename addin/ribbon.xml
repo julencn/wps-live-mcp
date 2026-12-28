@@ -1,0 +1,5 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2006/01/customui" onLoad="OnAddinLoad">
+  <ribbon startFromScratch="false"><tabs><tab id="wpsLiveTab" label="AI 写作">
+    <group id="wpsLiveGroup" label="连接"><button id="wpsLiveStatus" label="本地桥接已加载" onAction="OnAction" enabled="true" visible="true" size="large"/></group>
+  </tab></tabs></ribbon>
+</customUI>

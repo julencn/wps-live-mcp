@@ -1,0 +1,10 @@
+{
+  "name": "wps-live-mcp",
+  "version": "1.3.4",
+  "description": "MCP server that edits documents, workbooks and presentations open in WPS for Mac",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "wps-live-mcp": "./mcp.mjs" },
+  "scripts": { "setup": "node setup.mjs install", "doctor": "node setup.mjs doctor", "test": "node --test test.mjs regression.test.mjs", "pack": "sh pack.sh" }
+}
