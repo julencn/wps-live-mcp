@@ -2,7 +2,35 @@
 
 让 Codex、Claude Code、Antigravity 等 MCP 客户端直接编辑 Mac 上打开的 WPS 文件。你可以在 WPS 中看到修改，审阅文字修订，检查版面，再决定是否保存。
 
-**[下载 1.3.4 安装包](https://github.com/julencn/wps-live-mcp/raw/main/releases/v1.3.4/wps-live-mcp-1.3.4.zip)** · [SHA-256 校验值](releases/v1.3.4/SHA256SUMS) · [版本记录](CHANGELOG.md)
+**[下载 1.3.4 安装包](https://github.com/julencn/wps-live-mcp/raw/main/releases/v1.3.4/wps-live-mcp-1.3.4.zip)** · [备用下载](https://github.com/julencn/wps-live-mcp/releases/download/v1.3.4/wps-live-mcp-1.3.4.zip) · [SHA-256 校验值](releases/v1.3.4/SHA256SUMS) · [版本记录](CHANGELOG.md)
+
+## 让 AI 帮你安装
+
+先保存手头的 WPS 文件。把下方整段指令复制到 Mac 上能执行终端命令的 **Codex、Claude Code 或 Antigravity** 中。普通 ChatGPT 网页对话无法直接完成本机安装。
+
+如果已经收到 `wps-live-mcp-1.3.4.zip`，请同时告诉 AI 文件保存在什么位置。安装后若提示重开会话，请把第 6 至 8 步复制到新会话中继续测试。
+
+```text
+请帮我在这台 Mac 上全自动安装并配置 WPS Live MCP v1.3.4，让你能够直接操作我的 WPS 文字、表格和演示。
+
+GitHub 项目地址：
+https://github.com/julencn/wps-live-mcp
+
+请你自行完成以下全部操作：
+
+1. 阅读项目 README，检查 macOS、WPS Office 和 Node.js 环境，缺少依赖时帮我安装，Node.js 要求 20 或以上版本。
+2. 从 GitHub 下载 v1.3.4 正式安装包。如果下载失败，尝试备用地址，或使用我提供的 ZIP 安装包，并核对 SHA-256。
+3. 解压到固定的本地目录，执行 node setup.mjs install 完成安装。
+4. 将 wps-live MCP 全局注册到当前使用的 AI 客户端，保留其他已有的 MCP 配置，确保以后新建会话也能使用。
+5. 保存工作后重启 WPS，执行 node setup.mjs doctor 检查连接状态。
+6. 实际调用 wps_info 验证连接，并新建一个测试文档，测试文字写入、字体字号、加粗、段落排版、表格、批注和修订功能，保存后重新打开验证。
+7. 遇到问题请自行排查并解决，不要修改我已有的办公文件，不要泄露令牌或个人信息。
+8. 全部完成后，用中文告诉我安装结果、测试结果以及以后如何使用。
+
+请直接动手执行，不要只给我安装教程。除非必须由我授权、登录或重启客户端，否则请自行完成整个流程。
+```
+
+## 功能一览
 
 | 应用 | 可以做什么 |
 | --- | --- |
